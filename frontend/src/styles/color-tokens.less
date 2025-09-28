@@ -1,0 +1,261 @@
+// AI Law Consulting App - Color System
+// Primary Colors
+@primary-color: #0F4C5C;
+@primary-light: #1A6B7D;
+@primary-dark: #0A3A47;
+@secondary-color: #B87333;
+@secondary-light: #D4944D;
+@secondary-dark: #9A5F2A;
+
+// Light Theme Colors
+@light-background: #FFFFFF;
+@light-background-secondary: #F8F9FA;
+@light-background-tertiary: #F1F3F4;
+
+@light-surface: #FFFFFF;
+@light-surface-elevated: #FFFFFF;
+@light-surface-overlay: rgba(15, 76, 92, 0.05);
+
+@light-text-primary: #1A1A1A;
+@light-text-secondary: #6B7280;
+@light-text-tertiary: #9CA3AF;
+@light-text-inverse: #FFFFFF;
+
+@light-button-primary-bg: #0F4C5C;
+@light-button-primary-text: #FFFFFF;
+@light-button-secondary-bg: #B87333;
+@light-button-secondary-text: #FFFFFF;
+
+@light-border: #E5E7EB;
+@light-border-light: #F3F4F6;
+@light-border-dark: #D1D5DB;
+
+@light-shadow: rgba(0, 0, 0, 0.1);
+@light-overlay: rgba(0, 0, 0, 0.5);
+
+// Dark Theme Colors (Black Theme)
+@dark-primary: #E5E5E5;
+@dark-primary-light: #F5F5F5;
+@dark-primary-dark: #D4D4D4;
+@dark-secondary: #A3A3A3;
+@dark-secondary-light: #B3B3B3;
+@dark-secondary-dark: #737373;
+
+@dark-background: #0A0A0A;
+@dark-background-secondary: #171717;
+@dark-background-tertiary: #262626;
+
+@dark-surface: #171717;
+@dark-surface-elevated: #262626;
+@dark-surface-overlay: rgba(229, 229, 229, 0.05);
+
+@dark-text-primary: #E5E5E5;
+@dark-text-secondary: #A3A3A3;
+@dark-text-tertiary: #737373;
+@dark-text-inverse: #0A0A0A;
+
+@dark-button-primary-bg: #E5E5E5;
+@dark-button-primary-text: #0A0A0A;
+@dark-button-secondary-bg: #A3A3A3;
+@dark-button-secondary-text: #0A0A0A;
+
+@dark-border: #404040;
+@dark-border-light: #525252;
+@dark-border-dark: #262626;
+
+@dark-shadow: rgba(0, 0, 0, 0.5);
+@dark-overlay: rgba(0, 0, 0, 0.8);
+
+// Status Colors (same for both themes)
+@success-color: #10B981;
+@success-light: #34D399;
+@success-dark: #059669;
+
+@warning-color: #F59E0B;
+@warning-light: #FBBF24;
+@warning-dark: #D97706;
+
+@error-color: #EF4444;
+@error-light: #F87171;
+@error-dark: #DC2626;
+
+@info-color: #3B82F6;
+@info-light: #60A5FA;
+@info-dark: #2563EB;
+
+// Chat Specific Colors
+@chat-bubble-user-light: #0F4C5C;
+@chat-bubble-user-dark: #146777;
+@chat-bubble-ai-light: #F3F4F6;
+@chat-bubble-ai-dark: #334155;
+
+// CSS Custom Properties for Dynamic Theming
+:root {
+  // Light theme (default)
+  --color-primary: @primary-color;
+  --color-primary-light: @primary-light;
+  --color-primary-dark: @primary-dark;
+  --color-secondary: @secondary-color;
+  --color-secondary-light: @secondary-light;
+  --color-secondary-dark: @secondary-dark;
+  
+  --color-background: @light-background;
+  --color-background-secondary: @light-background-secondary;
+  --color-background-tertiary: @light-background-tertiary;
+  
+  --color-surface: @light-surface;
+  --color-surface-elevated: @light-surface-elevated;
+  --color-surface-overlay: @light-surface-overlay;
+  
+  --color-text-primary: @light-text-primary;
+  --color-text-secondary: @light-text-secondary;
+  --color-text-tertiary: @light-text-tertiary;
+  --color-text-inverse: @light-text-inverse;
+  
+  --color-button-primary-bg: @light-button-primary-bg;
+  --color-button-primary-text: @light-button-primary-text;
+  --color-button-secondary-bg: @light-button-secondary-bg;
+  --color-button-secondary-text: @light-button-secondary-text;
+  
+  --color-border: @light-border;
+  --color-border-light: @light-border-light;
+  --color-border-dark: @light-border-dark;
+  
+  --color-shadow: @light-shadow;
+  --color-overlay: @light-overlay;
+  
+  --color-success: @success-color;
+  --color-warning: @warning-color;
+  --color-error: @error-color;
+  --color-info: @info-color;
+  
+  --color-chat-bubble-user: @chat-bubble-user-light;
+  --color-chat-bubble-ai: @chat-bubble-ai-light;
+}
+
+// Dark theme
+.theme-dark {
+  --color-primary: @dark-primary;
+  --color-primary-light: @dark-primary-light;
+  --color-secondary: @dark-secondary;
+  --color-secondary-light: @dark-secondary-light;
+  
+  --color-background: @dark-background;
+  --color-background-secondary: @dark-background-secondary;
+  --color-background-tertiary: @dark-background-tertiary;
+  
+  --color-surface: @dark-surface;
+  --color-surface-elevated: @dark-surface-elevated;
+  --color-surface-overlay: @dark-surface-overlay;
+  
+  --color-text-primary: @dark-text-primary;
+  --color-text-secondary: @dark-text-secondary;
+  --color-text-tertiary: @dark-text-tertiary;
+  --color-text-inverse: @dark-text-inverse;
+  
+  --color-button-primary-bg: @dark-button-primary-bg;
+  --color-button-primary-text: @dark-button-primary-text;
+  --color-button-secondary-bg: @dark-button-secondary-bg;
+  --color-button-secondary-text: @dark-button-secondary-text;
+  
+  --color-border: @dark-border;
+  --color-border-light: @dark-border-light;
+  --color-border-dark: @dark-border-dark;
+  
+  --color-shadow: @dark-shadow;
+  --color-overlay: @dark-overlay;
+  
+  --color-chat-bubble-user: @chat-bubble-user-dark;
+  --color-chat-bubble-ai: @chat-bubble-ai-dark;
+  
+  // Additional properties for login components
+  --color-buttonPrimaryBg: @dark-button-primary-bg;
+  --color-buttonPrimaryText: @dark-button-primary-text;
+  --color-buttonPrimaryHover: @dark-primary-light;
+  --color-buttonPrimaryPressed: @dark-primary-dark;
+  --color-inputBg: @dark-surface;
+  --color-inputBorder: @dark-border;
+  --color-inputBorderFocus: @dark-primary;
+  --color-inputText: @dark-text-primary;
+  --color-inputPlaceholder: @dark-text-tertiary;
+}
+
+// Light theme explicit class
+.theme-light {
+  --color-primary: @primary-color;
+  --color-primary-light: @primary-light;
+  --color-primary-dark: @primary-dark;
+  --color-secondary: @secondary-color;
+  --color-secondary-light: @secondary-light;
+  --color-secondary-dark: @secondary-dark;
+  
+  --color-background: @light-background;
+  --color-background-secondary: @light-background-secondary;
+  --color-background-tertiary: @light-background-tertiary;
+  
+  --color-surface: @light-surface;
+  --color-surface-elevated: @light-surface-elevated;
+  --color-surface-overlay: @light-surface-overlay;
+  
+  --color-text-primary: @light-text-primary;
+  --color-text-secondary: @light-text-secondary;
+  --color-text-tertiary: @light-text-tertiary;
+  --color-text-inverse: @light-text-inverse;
+  
+  --color-button-primary-bg: @light-button-primary-bg;
+  --color-button-primary-text: @light-button-primary-text;
+  --color-button-secondary-bg: @light-button-secondary-bg;
+  --color-button-secondary-text: @light-button-secondary-text;
+  
+  --color-border: @light-border;
+  --color-border-light: @light-border-light;
+  --color-border-dark: @light-border-dark;
+  
+  --color-shadow: @light-shadow;
+  --color-overlay: @light-overlay;
+  
+  --color-success: @success-color;
+  --color-warning: @warning-color;
+  --color-error: @error-color;
+  --color-info: @info-color;
+  
+  --color-chat-bubble-user: @chat-bubble-user-light;
+  --color-chat-bubble-ai: @chat-bubble-ai-light;
+  
+  // Additional properties for login components
+  --color-buttonPrimaryBg: @light-button-primary-bg;
+  --color-buttonPrimaryText: @light-button-primary-text;
+  --color-buttonPrimaryHover: @primary-light;
+  --color-buttonPrimaryPressed: @primary-dark;
+  --color-inputBg: @light-surface;
+  --color-inputBorder: @light-border;
+  --color-inputBorderFocus: @primary-color;
+  --color-inputText: @light-text-primary;
+  --color-inputPlaceholder: @light-text-tertiary;
+}
+
+// Utility mixins for theme transitions
+.theme-transition() {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.theme-transition-fast() {
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.theme-transition-slow() {
+  transition: background-color 0.5s ease, color 0.5s ease, border-color 0.3s ease, box-shadow 0.5s ease;
+}
+
+// Theme-specific mixins for conditional styling
+.theme-light(@rules) {
+  .theme-light & {
+    @rules();
+  }
+}
+
+.theme-dark(@rules) {
+  .theme-dark & {
+    @rules();
+  }
+}

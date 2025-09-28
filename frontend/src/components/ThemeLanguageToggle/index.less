@@ -1,0 +1,51 @@
+@import '../../styles/design-system.less';
+@import '../../styles/color-tokens.less';
+
+.theme-language-toggle {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+
+  .toggle-btn {
+    .theme-button();
+    min-width: 60px !important;
+    height: 60px !important;
+    border-radius: 50% !important;
+    font-size: 24px !important;
+    padding: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    
+    &::after {
+      border: none !important;
+    }
+    
+    &.button-hover {
+      transform: scale(0.95);
+    }
+  }
+  
+  .theme-toggle {
+    background-color: var(--color-surface, @light-surface) !important;
+    color: var(--color-text-primary, @light-text-primary) !important;
+    border: 1px solid var(--color-border, @light-border) !important;
+    
+    &:hover, &.button-hover {
+      background-color: var(--color-primary, @primary-color) !important;
+      color: var(--color-textOnPrimary, @white) !important;
+    }
+  }
+  
+  .language-toggle {
+    background-color: var(--color-surface, @light-surface) !important;
+    color: var(--color-text-primary, @light-text-primary) !important;
+    border: 1px solid var(--color-border, @light-border) !important;
+    font-weight: bold !important;
+    
+    &:hover, &.button-hover {
+      background-color: var(--color-secondary, @secondary-color) !important;
+      color: var(--color-textOnSecondary, @white) !important;
+    }
+  }
+}
